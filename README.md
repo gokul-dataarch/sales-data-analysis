@@ -1,8 +1,8 @@
 # sales-data-analysis
- Project Name –Superstore Sales Analysis
+ Project Name – Superstore Sales Analysis
 
 # Overview
-This project analyzes type of data, sales / customer / survey data to identify key trends and insights. The raw data was cleaned, validated, and visualized to support data-driven decision making.
+This project analyzes type of data, sales , customer , survey data to identify key trends and insights. The raw data was cleaned, validated, and visualized to support data-driven decision making.
 
 # Dataset
 - Source: Kaggle / company data / self-collected
@@ -11,7 +11,6 @@ This project analyzes type of data, sales / customer / survey data to identify k
 
 # Tools & Technologies
 - Excel – data cleaning, pivot tables
-- SQL – querying and aggregation
 - Power BI – dashboard and visualization
 
 # Methodology
@@ -20,6 +19,13 @@ This project analyzes type of data, sales / customer / survey data to identify k
 3. Analysis: Used SQL queries and pivot tables to identify patterns.
 4. Visualization: Built an interactive Power BI dashboard.
 
+# Key Insights
+- Analyzed over all slaes and profit performance.
+- Identified top performing and low performing product categories.
+- Evaluated the impact of discounts on profitability.
+- Analyzed sales and profit across different sates and cities.
+- Identified loss making sub categories.
+- Created n interactive dashboard to support data driven business decisions.
 
 # Files in this Repository
 - data – raw and cleaned datasets
@@ -28,5 +34,5 @@ This project analyzes type of data, sales / customer / survey data to identify k
 
 # Author
   Gokulnath K
-Aspiring Data Analyst | Excel • SQL • Power BI • Python
+  Aspiring Data Analyst | Excel • SQL • Power BI • Python /
   email - gokul0024w@gmail.com
